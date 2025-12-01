@@ -1,2 +1,5 @@
-faiss-cpu==1.7.4  # CPU版本，若需GPU可替换为 faiss-gpu
+
 numpy==1.26.0     # Faiss 依赖 numpy 处理向量
+scikit-learn>=1.0.0
+
+faiss-cpu==1.7.4  # CPU版本，若需GPU可替换为 faiss-gpu
