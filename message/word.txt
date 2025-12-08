@@ -1,0 +1,5 @@
+    "Python是一种解释型、面向对象的高级编程语言",
+    "TensorFlow是Google开发的深度学习框架",
+    "PyTorch是Facebook开发的机器学习库",
+    "神经网络受人脑结构启发而设计",
+    "GPT模型使用Transformer架构进行自然语言处理"

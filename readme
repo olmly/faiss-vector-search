@@ -1,0 +1,6 @@
+# 1. 用修正后的代码替换 search.py
+# 2. 重新构建镜像
+sudo docker build -t faiss-search:2.0 .
+
+# 3. 运行测试
+sudo docker run -it faiss-search:2.0 python search.py
