@@ -3,4 +3,4 @@
 sudo docker build -t faiss-search:2.0 .
 
 # 3. 运行测试
-sudo docker run -it faiss-search:2.0 python search.py
+sudo docker run -it faiss-search:2.0 python search3.0.py
